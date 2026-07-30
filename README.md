@@ -1,115 +1,83 @@
 # MisterVodka Legal Pages
 
-אתר סטטי מינימלי עבור מסמכי הפרטיות ומחיקת החשבון של אפליקציית מיסטר וודקה.
+אתר סטטי עבור מדיניות הפרטיות ומחיקת החשבון של אפליקציית מיסטר וודקה.
 
-## שם ה-Repository
+## מבנה ה-Repository
 
-```text
-mistervodka-legal
-```
-
-## כתובת קשר פעילה
+קובצי האתר נמצאים ישירות בשורש ה-Repository:
 
 ```text
-mareetechnology@gmail.com
-```
-
-הכתובת משמשת לפניות פרטיות, תמיכה ובקשות מחיקת חשבון.
-
-## מבנה
-
-```text
-public/
+mistervodka-legal/
 ├── index.html
 ├── styles.css
 ├── _headers
 ├── robots.txt
 ├── privacy/
 │   └── index.html
-└── account-deletion/
-    └── index.html
+├── account-deletion/
+│   └── index.html
+├── README.md
+└── .gitignore
 ```
 
-## כתובות לאחר פריסה
-
-בהנחה ש-Cloudflare מספקת דומיין כגון:
+## הגדרות Cloudflare Pages
 
 ```text
-https://mistervodka-legal.pages.dev
+Production branch: main
+Framework preset: None
+Root directory: להשאיר ריק
+Build command: exit 0
+Build output directory: .
 ```
 
-כתובת מדיניות הפרטיות:
+הנקודה (`.`) בשדה Build output directory מציינת ששורש ה-Repository הוא תיקיית האתר המוכנה לפריסה.
+
+## כתובות לאחר הפריסה
 
 ```text
-https://mistervodka-legal.pages.dev/privacy/
+https://<project>.pages.dev/
+https://<project>.pages.dev/privacy/
+https://<project>.pages.dev/account-deletion/
 ```
 
-כתובת מחיקת החשבון:
+## CSS
+
+שם קובץ העיצוב הוא:
 
 ```text
-https://mistervodka-legal.pages.dev/account-deletion/
+styles.css
 ```
 
-## יצירת Repository ודחיפה ל-GitHub
+זהו שם תקין ומקובל. כל עמודי ה-HTML מפנים אליו באמצעות:
 
-צרו ב-GitHub Repository ציבורי ריק בשם:
+```html
+<link rel="stylesheet" href="styles.css">  <!-- index.html -->
+<link rel="stylesheet" href="../styles.css">  <!-- pages in subfolders -->
+```
+
+## כתובת קשר
 
 ```text
-mistervodka-legal
+mareetechnology@gmail.com
 ```
 
-לאחר מכן מתוך תיקיית הפרויקט:
+## עדכון Git
 
 ```powershell
-git init
-git add .
-git commit -m "chore: add MisterVodka legal pages"
-git branch -M main
-git remote add origin https://github.com/MareeTechnology/mistervodka-legal.git
-git push -u origin main
+git add -A
+git commit -m "fix: align static site structure with Cloudflare Pages"
+git push
 ```
 
-## חיבור ל-Cloudflare Pages
 
-1. פתחו Cloudflare Dashboard.
-2. עברו אל **Workers & Pages**.
-3. בחרו **Create application → Pages → Connect to Git**.
-4. בחרו את `mistervodka-legal`.
-5. Framework preset: `None`.
-6. Build command: להשאיר ריק.
-7. Build output directory:
-   ```text
-   public
-   ```
-8. בצעו Deploy.
+## פתיחה מקומית ללא שרת
 
-## Google Play Console
+הקישורים באתר הם יחסיים, ולכן ניתן לפתוח ישירות את:
 
-בשדה מדיניות הפרטיות הזינו את כתובת `/privacy/`.
+```text
+index.html
+privacy/index.html
+account-deletion/index.html
+```
 
-בשדה מחיקת חשבון ונתונים הזינו את כתובת `/account-deletion/`.
-
-## תוכן ומגבלות
-
-- המפעיל: חברת מיסטר וודקה בע״מ.
-- אין כרגע עיבוד של פרטי כרטיס אשראי באפליקציה.
-- אין הרשאת GPS או איסוף מיקום מכשיר.
-- קיימת השלמת כתובת באמצעות Google Places לפי טקסט שהמשתמש מקליד.
-- רכישת אלכוהול וקבלת מוצרים מוגבלי גיל מיועדות לבני 18 ומעלה ובכפוף להצגת תעודה מזהה.
-- האתר מצהיר שמוצרי טבק או ניקוטין אינם נמכרים באפליקציה; אביזרים ללא טבק או ניקוטין עשויים להופיע.
-- מחיקת החשבון אינה בהכרח מוחקת היסטוריית הזמנות ורשומות שנדרש לשמור מסיבות חוקיות, חשבונאיות או אבטחתיות.
-
-## הערה
-
-הנוסח מבוסס על Audit טכני של הקוד ועל המידע שנמסר על ידי בעלת האפליקציה.
-זהו נוסח תפעולי מותאם ליישום הקיים ואינו מחליף ייעוץ משפטי פרטני.
-
-## עיצוב
-
-האתר משתמש במבנה מינימלי של עמודי מדיניות מקצועיים:
-
-- תוכן עניינים עם קישורים פנימיים לכל סעיף.
-- תוכן עניינים עם קישורים פנימיים לסעיפים.
-- כותרות בגודל מאוזן ועמוד טקסט צר ונוח לקריאה.
-- קישורי טקסט ללא רכיבים מיותרים.
-- ללא JavaScript, עוגיות, Analytics או גופנים חיצוניים.
+גם באמצעות לחיצה כפולה, והעיצוב ייטען כראוי.
