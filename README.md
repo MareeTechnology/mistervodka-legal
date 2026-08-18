@@ -1,6 +1,6 @@
 # MisterVodka Legal Pages
 
-אתר סטטי עבור מדיניות הפרטיות ומחיקת החשבון של אפליקציית מיסטר וודקה.
+אתר סטטי עבור תנאי השימוש, מדיניות הפרטיות ומחיקת החשבון של אפליקציית מיסטר וודקה.
 
 ## מבנה ה-Repository
 
@@ -12,6 +12,8 @@ mistervodka-legal/
 ├── styles.css
 ├── _headers
 ├── robots.txt
+├── terms/
+│   └── index.html
 ├── privacy/
 │   └── index.html
 ├── account-deletion/
@@ -19,6 +21,9 @@ mistervodka-legal/
 ├── README.md
 └── .gitignore
 ```
+
+קובצי השורש הם האתר הקנוני המוכן לפריסה. קיימת גם תיקיית `public/` ישנה
+וכפולה; אין לערוך אותה לצורך שינויי הייצור, והיא אינה המקור הקנוני.
 
 ## הגדרות Cloudflare Pages
 
@@ -36,6 +41,7 @@ Build output directory: .
 
 ```text
 https://<project>.pages.dev/
+https://<project>.pages.dev/terms/
 https://<project>.pages.dev/privacy/
 https://<project>.pages.dev/account-deletion/
 ```
@@ -76,6 +82,7 @@ git push
 
 ```text
 index.html
+terms/index.html
 privacy/index.html
 account-deletion/index.html
 ```
