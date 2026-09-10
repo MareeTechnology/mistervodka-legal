@@ -28,7 +28,7 @@
         מדיניות זו מפרטת איזה מידע נאסף באפליקציית מיסטר וודקה,
         לאילו מטרות נעשה בו שימוש וכיצד ניתן לפנות אלינו.
       </p>
-      <p class="last-updated">עודכן לאחרונה: 18 באוגוסט 2026</p>
+      <p class="last-updated">עודכן לאחרונה: 10 בספטמבר 2026</p>
     </header>
 
     <div class="page-shell">
@@ -97,8 +97,8 @@
               <dd>יתרת מטבעות, תוצאות משחקים, מימושי תגמולים ומועדי פעילות.</dd>
             </div>
             <div class="data-row">
-              <dt>חיפוש כתובת</dt>
-              <dd>טקסט שהמשתמש מקליד ופרטי מקום שמתקבלים מ־Google Places לצורך השלמת כתובת ובדיקת אזור משלוח.</dd>
+              <dt>חיפוש ובדיקת כתובת</dt>
+              <dd>טקסט שהמשתמש מקליד לצורך חיפוש כתובת עשוי להישלח ל־Google Places לצורך הצגת הצעות להשלמת כתובת. לאחר בחירת כתובת, הכתובת הנבחרת עשויה להישלח ל־Geoapify לצורך המרתה למיקום גאוגרפי ובדיקת התאמתה לאזורי המשלוח. הקואורדינטות המשמשות לבדיקה מעובדות בצד השרת ואינן נשמרות כחלק מפרטי ההזמנה או הוכחת הזכאות למשלוח.</dd>
             </div>
             <div class="data-row">
               <dt>מידע טכני</dt>
@@ -130,7 +130,8 @@
             <li>מידע שהמשתמש מוסר בעת התחברות, הזמנה או פנייה אלינו.</li>
             <li>מידע שנוצר בעת ביצוע הזמנה או שימוש במשחקים, בארנק ובהתראות.</li>
             <li>מידע טכני שמתקבל משירותי Firebase, Google ושירותי הענן שבהם אנו משתמשים.</li>
-            <li>מידע מ־Google Places לאחר שהמשתמש מקליד או בוחר כתובת.</li>
+            <li>מידע מ־Google Places לצורך הצגת הצעות להשלמת כתובת שהמשתמש מקליד.</li>
+            <li>מידע שמתקבל מ־Geoapify לאחר בחירת כתובת, לצורך המרת הכתובת למיקום גאוגרפי ובדיקת התאמתה לאזורי המשלוח.</li>
           </ul>
         </section>
 
@@ -153,11 +154,25 @@
           <p>לצורך הפעלת האפליקציה אנו משתמשים בשירותים הבאים:</p>
           <ul>
             <li><strong>Google Firebase</strong> — אימות משתמשים, מסד נתונים, אחסון, פונקציות ענן והתראות.</li>
-            <li><strong>Google Places</strong> — השלמת כתובות ובדיקת פרטי מקום.</li>
-            <li><strong>ספק SMS ‏019</strong> — שליחה ואימות של קוד לצורך אימות הזמנה.</li>
+            <li><strong>Google Maps Platform / Google Places</strong> — הצגת הצעות להשלמת כתובת במהלך הזנת כתובת.</li>
+            <li><strong>Geoapify</strong> — המרת הכתובת הנבחרת למיקום גאוגרפי לצורך בדיקת התאמתה לאזורי המשלוח.</li>
+            <li><strong>ספק SMS ‏019</strong> — שליחת מסרונים תפעוליים הקשורים להזמנות, לרבות אישורי קליטת הזמנה.</li>
             <li><strong>Waze</strong> — כאשר המשתמש בוחר לפתוח כתובת ב־Waze.</li>
             <li><strong>Cloudflare Pages</strong> — אירוח עמודי התנאים, המדיניות ומחיקת החשבון.</li>
           </ul>
+
+          <p>
+            השימוש ב־Google Maps Platform וב־Google Places כפוף ל<a class="text-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">מדיניות הפרטיות של Google</a>.
+          </p>
+          <p>
+            מידע על אופן הטיפול של Geoapify בבקשות API מופיע ב<a class="text-link" href="https://www.geoapify.com/privacy-policy/" target="_blank" rel="noopener noreferrer">מדיניות הפרטיות של Geoapify</a>.
+          </p>
+          <p>
+            Powered by
+            <a class="text-link" href="https://www.geoapify.com/" target="_blank" rel="noopener noreferrer">Geoapify</a>
+            ·
+            <a class="text-link" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">© OpenStreetMap contributors</a>
+          </p>
 
           <p>מידע עשוי להימסר גם:</p>
           <ul>
